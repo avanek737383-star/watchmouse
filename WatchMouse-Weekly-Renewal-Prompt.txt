@@ -1,0 +1,30 @@
+Renew my existing WatchMouse iPhone + Apple Watch development apps. This is a signing and deployment maintenance task, not a feature-development task. You are authorized to rebuild, refresh free Personal Team provisioning, re-sign, reinstall both apps, and create updated local backups.
+
+Project and devices
+- Project directory: /Users/avanek/watch-ble-mouse-bridge
+- Xcode project: app-watchos/WatchMouseRemote.xcodeproj
+- Watch scheme: WatchMouseRemoteWatch
+- iPhone target: WatchMouseRemote
+- Watch target: WatchMouseRemoteWatch
+- Bundle IDs: com.watchmouse.remote and com.watchmouse.remote.watchkitapp
+- Signing: Andrew Van Ek, free Personal Team; last known team ID <your team ID here>. Verify the available account rather than switching teams.
+- Last known iPhone UDID: <your iPhone UDID here>
+- Last known Watch UDID: <your Watch UDID here>
+- Identify the actual connected devices before using these IDs.
+
+Preserve the working setup
+The Watch sends URLSession HTTP input to an ESP32, which sends BLE HID mouse reports to iPhone AssistiveTouch. The board can run from the iPhone's USB-C power and creates WatchMouse-Bridge Wi-Fi. Normal app renewal does not require the board's serial connection or firmware reflashing.
+Keep the current source, foreground automatic reconnect, tap-to-click, direction mapping, and stored user preferences. The owner reported that 48x Crown Scroll Speed helped substantially. Preserve that setting where possible. Do not repeat sensitivity migrations or revive the rejected two-second scroll queue experiment. Leave firmware, Wi-Fi credentials, device pairing, and website content unchanged. Do not delete the installed apps merely to renew signing; preserving their data/settings is preferred. Keep debugger attachment disabled for normal independent Watch trials.
+
+Procedure
+1. Read applicable AGENTS.md instructions and inspect current source/deployment notes, especially output/pending-deployment/manifest.json. Preserve existing unrelated work. Verify the current working project before rebuilding; the legacy Swift files outside the Watch subdirectory are not the active Watch implementation.
+2. Check device availability, for example with xcrun devicectl list devices. Ask me to put the Mac, iPhone, and Watch on the same reachable home Wi-Fi (currently <your home Wi-Fi>), with Bluetooth on and the Watch unlocked and nearby. If the iPhone needs a USB connection to restore developer connectivity, ask me to connect it. Do not reset/unpair devices as a routine renewal step.
+3. Inspect the provisioning profiles and their actual expiration dates. Free Personal Team profiles last seven days; the original backed-up profiles expired November 29, 2026. That historical date is not the current deadline after subsequent renewals. Xcode must have network access to refresh provisioning.
+4. Use automatic signing with my existing Personal Team to obtain fresh profiles and build the existing iPhone and Watch apps. Xcode's WatchMouseRemoteWatch scheme builds both the Watch app and embedded iPhone companion. Use the current physical destinations. A command-line build may use -allowProvisioningUpdates when appropriate, but xcodebuild build alone does not install or launch apps.
+5. Install/re-sign both apps on their actual devices using Xcode Run or supported device deployment tools. Verify that both app bundles are signed correctly and that their provisioning expiration dates advanced. A successful build with the same near-expiry profile is not a completed renewal. If a fresh profile cannot be obtained, explain the concrete blocker rather than claiming another seven days of validity. Ask me only for necessary account, trust, unlock, or physical-device actions.
+6. Confirm the updated Watch app launches. Once installation is complete, tell me to return both devices to WatchMouse-Bridge Wi-Fi, leaving Bluetooth on, and confirm the bridge's BLE mouse is paired to the iPhone with AssistiveTouch enabled. Let me test pointer motion, tap-to-click, Crown direction/strength, and reconnection. Do not open the ESP32 serial monitor during the trial; opening the port previously reset the board and disrupted its network.
+7. REMOVED (November 30, 2026, by Andrew's decision): this step previously created dated backup ZIPs and a manifest after each renewal; it was dropped because backups of signed builds are useless once their 7-day profiles expire, and the build assets now live on ONEFIVE.
+8. Verify ZIP integrity and verify signatures after extracting the app archives. Record the renewal date, new expiration dates, app/build identities, backup paths, and physical test outcome in the local project notes. Report any remaining unverified hardware behavior honestly.
+
+Completion report
+State whether both apps were installed/launched, their new profile expiration dates, the next renewal deadline, backup locations, and anything I still need to do. The ESP32 firmware does not expire. Xcode can be quit after deployment. Do not purchase developer membership, create calendar events, publish website changes, or add features as part of this renewal task.

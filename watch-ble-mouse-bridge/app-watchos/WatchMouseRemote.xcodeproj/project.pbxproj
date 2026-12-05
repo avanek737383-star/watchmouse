@@ -1,0 +1,418 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A10000012CE0000100000001 /* iOSApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000012CE0000100000001 /* iOSApp.swift */; };
+		A10000022CE0000100000001 /* iOSContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000022CE0000100000001 /* iOSContentView.swift */; };
+		A10000032CE0000100000001 /* WatchMouseRemoteWatch.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = C10000022CE0000100000001 /* WatchMouseRemoteWatch.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		A10000042CE0000100000001 /* WatchMouseRemoteApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000042CE0000100000001 /* WatchMouseRemoteApp.swift */; };
+		A10000052CE0000100000001 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000052CE0000100000001 /* ContentView.swift */; };
+		A10000062CE0000100000001 /* HTTPMouseClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000062CE0000100000001 /* HTTPMouseClient.swift */; };
+		A10000072CE0000100000001 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000072CE0000100000001 /* SettingsView.swift */; };
+		A10000092CE0000100000001 /* CrownScroll.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000092CE0000100000001 /* CrownScroll.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		P10000012CE0000100000001 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 010000012CE0000100000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = E10000022CE0000100000001;
+			remoteInfo = WatchMouseRemoteWatch;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		E10000032CE0000100000001 /* Embed Watch Content */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
+			dstSubfolderSpec = 16;
+			files = (
+				A10000032CE0000100000001 /* WatchMouseRemoteWatch.app in Embed Watch Content */,
+			);
+			name = "Embed Watch Content";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		B10000012CE0000100000001 /* iOSApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = iOSApp.swift; sourceTree = "<group>"; };
+		B10000022CE0000100000001 /* iOSContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = iOSContentView.swift; sourceTree = "<group>"; };
+		B10000032CE0000100000001 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		B10000042CE0000100000001 /* WatchMouseRemoteApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchMouseRemoteApp.swift; sourceTree = "<group>"; };
+		B10000052CE0000100000001 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		B10000062CE0000100000001 /* HTTPMouseClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HTTPMouseClient.swift; sourceTree = "<group>"; };
+		B10000072CE0000100000001 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		B10000082CE0000100000001 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		C10000012CE0000100000001 /* WatchMouseRemote.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = WatchMouseRemote.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		C10000022CE0000100000001 /* WatchMouseRemoteWatch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = WatchMouseRemoteWatch.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B10000092CE0000100000001 /* CrownScroll.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CrownScroll.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		F10000012CE0000100000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F10000022CE0000100000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		D10000012CE0000100000001 = {
+			isa = PBXGroup;
+			children = (
+				D10000022CE0000100000001 /* WatchMouseRemote */,
+				D10000032CE0000100000001 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		D10000022CE0000100000001 /* WatchMouseRemote */ = {
+			isa = PBXGroup;
+			children = (
+				D10000042CE0000100000001 /* iOS */,
+				D10000052CE0000100000001 /* Watch */,
+			);
+			path = WatchMouseRemote;
+			sourceTree = "<group>";
+		};
+		D10000032CE0000100000001 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				C10000012CE0000100000001 /* WatchMouseRemote.app */,
+				C10000022CE0000100000001 /* WatchMouseRemoteWatch.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		D10000042CE0000100000001 /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				B10000012CE0000100000001 /* iOSApp.swift */,
+				B10000022CE0000100000001 /* iOSContentView.swift */,
+				B10000032CE0000100000001 /* Info.plist */,
+			);
+			path = iOS;
+			sourceTree = "<group>";
+		};
+		D10000052CE0000100000001 /* Watch */ = {
+			isa = PBXGroup;
+			children = (
+				B10000042CE0000100000001 /* WatchMouseRemoteApp.swift */,
+				B10000052CE0000100000001 /* ContentView.swift */,
+				B10000092CE0000100000001 /* CrownScroll.swift */,
+				B10000062CE0000100000001 /* HTTPMouseClient.swift */,
+				B10000072CE0000100000001 /* SettingsView.swift */,
+				B10000082CE0000100000001 /* Info.plist */,
+			);
+			path = Watch;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		E10000012CE0000100000001 /* WatchMouseRemote */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C00000012CE0000100000001 /* Build configuration list for PBXNativeTarget "WatchMouseRemote" */;
+			buildPhases = (
+				S10000012CE0000100000001 /* Sources */,
+				F10000012CE0000100000001 /* Frameworks */,
+				R10000012CE0000100000001 /* Resources */,
+				E10000032CE0000100000001 /* Embed Watch Content */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				T10000012CE0000100000001 /* PBXTargetDependency */,
+			);
+			name = WatchMouseRemote;
+			productName = WatchMouseRemote;
+			productReference = C10000012CE0000100000001 /* WatchMouseRemote.app */;
+			productType = "com.apple.product-type.application";
+		};
+		E10000022CE0000100000001 /* WatchMouseRemoteWatch */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C00000022CE0000100000001 /* Build configuration list for PBXNativeTarget "WatchMouseRemoteWatch" */;
+			buildPhases = (
+				S10000022CE0000100000001 /* Sources */,
+				F10000022CE0000100000001 /* Frameworks */,
+				R10000022CE0000100000001 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = WatchMouseRemoteWatch;
+			productName = WatchMouseRemoteWatch;
+			productReference = C10000022CE0000100000001 /* WatchMouseRemoteWatch.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		010000012CE0000100000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					E10000012CE0000100000001 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+					E10000022CE0000100000001 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = 010000022CE0000100000001 /* Build configuration list for PBXProject "WatchMouseRemote" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = D10000012CE0000100000001;
+			productRefGroup = D10000032CE0000100000001 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				E10000012CE0000100000001 /* WatchMouseRemote */,
+				E10000022CE0000100000001 /* WatchMouseRemoteWatch */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		R10000012CE0000100000001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		R10000022CE0000100000001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		S10000012CE0000100000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000012CE0000100000001 /* iOSApp.swift in Sources */,
+				A10000022CE0000100000001 /* iOSContentView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		S10000022CE0000100000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000042CE0000100000001 /* WatchMouseRemoteApp.swift in Sources */,
+				A10000052CE0000100000001 /* ContentView.swift in Sources */,
+				A10000092CE0000100000001 /* CrownScroll.swift in Sources */,
+				A10000062CE0000100000001 /* HTTPMouseClient.swift in Sources */,
+				A10000072CE0000100000001 /* SettingsView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		T10000012CE0000100000001 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = E10000022CE0000100000001 /* WatchMouseRemoteWatch */;
+			targetProxy = P10000012CE0000100000001 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		010000032CE0000100000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		010000042CE0000100000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+			};
+			name = Release;
+		};
+		C10000032CE0000100000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "<your team ID here>";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = WatchMouseRemote/iOS/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.watchmouse.remote;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		C10000042CE0000100000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "<your team ID here>";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = WatchMouseRemote/iOS/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.watchmouse.remote;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		C10000052CE0000100000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "<your team ID here>";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = WatchMouseRemote/Watch/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.watchmouse.remote.watchkitapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 9.0;
+			};
+			name = Debug;
+		};
+		C10000062CE0000100000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "<your team ID here>";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = WatchMouseRemote/Watch/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.watchmouse.remote.watchkitapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 9.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		010000022CE0000100000001 /* Build configuration list for PBXProject "WatchMouseRemote" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				010000032CE0000100000001 /* Debug */,
+				010000042CE0000100000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C00000012CE0000100000001 /* Build configuration list for PBXNativeTarget "WatchMouseRemote" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C10000032CE0000100000001 /* Debug */,
+				C10000042CE0000100000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C00000022CE0000100000001 /* Build configuration list for PBXNativeTarget "WatchMouseRemoteWatch" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C10000052CE0000100000001 /* Debug */,
+				C10000062CE0000100000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 010000012CE0000100000001 /* Project object */;
+}
